@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-01T14:45:47.075611+02:00",
+  "updated_at": "2026-11-08T14:51:36.166485+02:00",
   "items": {
     "750360": {
       "article_id": "750360",
@@ -1196,6 +1196,133 @@
       "days_until_deadline": 22,
       "notified_at": "2026-10-25T12:51:56.818662+02:00",
       "cached_at": "2026-10-25T12:51:55.436275+02:00"
+    },
+    "757304": {
+      "article_id": "757304",
+      "title": "Проєкт наказу Міністерства охорони здоров’я України «Про затвердження Переліку супутніх товарів, які заборонено придбавати та продавати в аптечних закладах та їх структурних підрозділах»",
+      "article_url": "https://www.apteka.ua/article/757304/",
+      "apteka_publication_date": "2026-11-04",
+      "content_hash": "917e1483a2e95895f7d27ee06a0972a40270714e914d9855c2f1a3237288853e",
+      "document_links": [
+        "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-37.pdf",
+        "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-dodatok-1-10.pdf",
+        "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-dodatok-2-9.pdf"
+      ],
+      "document_items": [
+        {
+          "url": "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-37.pdf",
+          "label": "Аналіз регуляторного впливу"
+        },
+        {
+          "url": "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-dodatok-1-10.pdf",
+          "label": "ВИТРАТИ"
+        },
+        {
+          "url": "https://www.apteka.ua/wp/wp-content/uploads/2026/11/ARV-dodatok-2-9.pdf",
+          "label": "ТЕСТ"
+        }
+      ],
+      "official_links": [],
+      "email_hints": [
+        "moz@moz.gov.ua",
+        "a.v.dolhovskyi@moz.gov.ua",
+        "moz.pharm@moz.gov.ua"
+      ],
+      "phone_hints": [],
+      "ai_status": "OK",
+      "ai_model": "gemini-3.1-flash-lite",
+      "ai_schema_version": 3,
+      "ai_cached": false,
+      "act_type": "наказ МОЗ",
+      "developer": "Міністерство охорони здоров’я України",
+      "official_source_url": "",
+      "official_publication_date": "2026-11-03",
+      "official_date_source": "GEMINI_VALIDATED",
+      "official_date_evidence": "Проєкт оприлюднений на сайті МОЗ України 03.11.2026 р.",
+      "deadline_date": "2026-12-03",
+      "deadline_basis": "CALCULATED",
+      "deadline_source": "GEMINI_VALIDATED",
+      "deadline_evidence": "Зауваження та пропозиції просимо надсилати протягом 30 днів починаючи з 03 листопада 2026 року",
+      "contact_department": "Міністерство охорони здоров’я України",
+      "contact_person": "",
+      "contact_position": "",
+      "postal_address": "м. Київ, 01601, вул. Грушевського 7",
+      "emails": [
+        "moz@moz.gov.ua",
+        "a.v.dolhovskyi@moz.gov.ua",
+        "moz.pharm@moz.gov.ua"
+      ],
+      "phones": [],
+      "submission_format": "письмово або електронною поштою",
+      "contacts_evidence": "Зауваження та пропозиції просимо надсилати протягом 30 днів починаючи з 03 листопада 2026 року до Міністерства охорони здоров’я України за адресою: м. Київ, 01601, вул. Грушевського 7, адреса електронної пошти: moz@moz.gov.ua, a.v.dolhovskyi@moz.gov.ua, moz.pharm@moz.gov.ua.",
+      "summary_paragraphs": [
+        "Проєкт наказу запроваджує перехід від лімітованого переліку товарів, дозволених до продажу в аптеках, до чіткого переліку товарів, які заборонено реалізовувати в аптечних закладах та їх структурних підрозділах.",
+        "Документом пропонується визнати таким, що втратив чинність, наказ МОЗ від 06 липня 2012 року № 498, який наразі регулює перелік товарів, дозволених до продажу в аптеках.",
+        "Затверджується новий перелік заборонених до продажу товарів, до якого увійшли алкогольні напої, тютюнові вироби, живі тварини, певні види хімічної продукції, автомобільні запчастини та побутове електронне обладнання, що не належить до медичних виробів."
+      ],
+      "confidence": "HIGH",
+      "warnings": [],
+      "days_until_deadline": 25,
+      "notified_at": "2026-11-08T14:51:36.166406+02:00",
+      "cached_at": "2026-11-08T14:51:27.617653+02:00"
+    },
+    "757217": {
+      "article_id": "757217",
+      "title": "Проєкт постанови Кабінету Міністрів України «Про внесення змін до деяких постанов Кабінету Міністрів України щодо забезпечення лікарськими засобами та медичними виробами»",
+      "article_url": "https://www.apteka.ua/article/757217/",
+      "apteka_publication_date": "2026-11-03",
+      "content_hash": "b4336e89419a740b6c7c50f0b323492007d7d9b4a37b99298e9c57653b49eef7",
+      "document_links": [
+        "https://www.apteka.ua/wp/wp-content/uploads/2026/11/Porivnyalna-tablytsya-.pdf"
+      ],
+      "document_items": [
+        {
+          "url": "https://www.apteka.ua/wp/wp-content/uploads/2026/11/Porivnyalna-tablytsya-.pdf",
+          "label": "Порівняльна таблиця"
+        }
+      ],
+      "official_links": [],
+      "email_hints": [
+        "moz@moz.gov.ua",
+        "g.g.rozmovenko@moz.gov.ua"
+      ],
+      "phone_hints": [],
+      "ai_status": "OK",
+      "ai_model": "gemini-3.1-flash-lite",
+      "ai_schema_version": 3,
+      "ai_cached": false,
+      "act_type": "постанова КМУ",
+      "developer": "Міністерство охорони здоров’я України",
+      "official_source_url": "",
+      "official_publication_date": "2026-11-02",
+      "official_date_source": "GEMINI_VALIDATED",
+      "official_date_evidence": "Проєкт оприлюднений на сайті МОЗ України 02.11.2026 р.",
+      "deadline_date": "2026-11-17",
+      "deadline_basis": "CALCULATED",
+      "deadline_source": "GEMINI_VALIDATED",
+      "deadline_evidence": "Пропозиції та зауваження щодо проєкту акта приймаються протягом 15 днів із дня оприлюднення",
+      "contact_department": "Департамент медичних послуг",
+      "contact_person": "Валерія Соручан",
+      "contact_position": "Директор Департаменту медичних послуг",
+      "postal_address": "вул. Грушевського, 7, м. Київ, 01601",
+      "emails": [
+        "moz@moz.gov.ua",
+        "g.g.rozmovenko@moz.gov.ua"
+      ],
+      "phones": [],
+      "submission_format": "у письмовій або електронній формі",
+      "contacts_evidence": "Пропозиції та зауваження щодо проєкту акта приймаються протягом 15 днів із дня оприлюднення у письмовій або електронній формі на адресу МОЗ: вул. Грушевського, 7, м. Київ, 01601, Департамент медичних послуг; електронні адреси: moz@moz.gov.ua, g.g.rozmovenko@moz.gov.ua.",
+      "summary_paragraphs": [
+        "Проєкт постанови розроблено для приведення нормативно-правових актів у відповідність до Закону України № 4954-IX, що стосується забезпечення медичною допомогою та реабілітацією військовослужбовців, ветеранів та осіб, звільнених з полону.",
+        "Зміни до постанови № 1303 передбачають уточнення механізмів фінансування безоплатного та пільгового відпуску лікарських засобів, зокрема шляхом реімбурсації та централізованих закупівель, а також оновлення переліку категорій захворювань.",
+        "Постанова № 1301 доповнюється положеннями щодо забезпечення медичними виробами осіб зі стійкими обмеженнями повсякденного функціонування, яким встановлено інвалідність, та уточнюються підстави для такого забезпечення.",
+        "Зміни до постанови № 687 уточнюють умови закупівлі та відшкодування вартості рецептурних лікарських засобів за рахунок коштів місцевих бюджетів, якщо вони не включені до Національного переліку основних лікарських засобів."
+      ],
+      "confidence": "HIGH",
+      "warnings": [],
+      "days_until_deadline": 9,
+      "notified_at": "2026-11-08T14:51:36.166406+02:00",
+      "cached_at": "2026-11-08T14:51:33.952406+02:00"
     }
   }
 }
