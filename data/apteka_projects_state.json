@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-22T16:09:21.301964+02:00",
+  "updated_at": "2026-11-29T17:11:41.459325+02:00",
   "items": {
     "750360": {
       "article_id": "750360",
@@ -1323,6 +1323,61 @@
       "days_until_deadline": 9,
       "notified_at": "2026-11-08T14:51:36.166406+02:00",
       "cached_at": "2026-11-08T14:51:33.952406+02:00"
+    },
+    "759436": {
+      "article_id": "759436",
+      "title": "Проєкт наказу МОЗ України «Деякі питання ведення Державного реєстру клінічних досліджень (випробувань) лікарських засобів»",
+      "article_url": "https://www.apteka.ua/article/759436/",
+      "apteka_publication_date": "2026-11-24",
+      "content_hash": "aecb9af1d8a57ecaecfc1da937267d7f55d261acee0c729d5dc9bb2f30e666cc",
+      "document_links": [],
+      "document_items": [],
+      "official_links": [
+        "https://moz.gov.ua/"
+      ],
+      "email_hints": [
+        "moz@moz.gov.ua"
+      ],
+      "phone_hints": [
+        "(044) 253-98-82"
+      ],
+      "ai_status": "ERROR",
+      "ai_model": "gemini-3.1-flash-lite",
+      "ai_schema_version": 3,
+      "ai_cached": false,
+      "act_type": "",
+      "developer": "",
+      "official_source_url": "",
+      "official_publication_date": "2026-11-23",
+      "official_date_source": "REGEX_FALLBACK",
+      "official_date_evidence": "",
+      "deadline_date": "2026-12-07",
+      "deadline_basis": "EXPLICIT",
+      "deadline_source": "REGEX_FALLBACK",
+      "deadline_evidence": "на офіційному вебсайті Міністерства охорони здоров’я України у мережі Інтернет (). Пропозиції та зауваження щодо проєкту акта просимо надсилати протягом 15 днів з дати публікації (із 23.11.2026 по 07.12.2026) на адресу МОЗ України у письмовому або електронному вигляді у формі порівняльної таблиці за адресою: вул. Грушевського, 7, м. Київ, 01601, контактна особа: Сакута Марія Андріївна, заступник директора Департаменту – начальник відділу з впровадження",
+      "contact_department": "",
+      "contact_person": "",
+      "contact_position": "",
+      "postal_address": "",
+      "emails": [
+        "moz@moz.gov.ua"
+      ],
+      "phones": [
+        "(044) 253-98-82"
+      ],
+      "submission_format": "",
+      "contacts_evidence": "",
+      "summary_paragraphs": [
+        "AI Summary тимчасово не сформовано через помилку обробки.",
+        "Перегляньте текст проєкту та супровідні документи за посиланнями."
+      ],
+      "confidence": "LOW",
+      "warnings": [
+        "Gemini error: RuntimeError: Gemini не відповів після 3 спроб: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ],
+      "days_until_deadline": 8,
+      "notified_at": "2026-11-29T17:11:41.459218+02:00",
+      "cached_at": "2026-11-29T17:11:40.202922+02:00"
     }
   }
 }
